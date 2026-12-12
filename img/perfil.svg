@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<rect width="300" height="400" fill="#ffd60a"/><circle cx="150" cy="170" r="70" fill="#fff" stroke="#111" stroke-width="6"/><circle cx="125" cy="160" r="8" fill="#111"/><circle cx="175" cy="160" r="8" fill="#111"/><path d="M120 200 q30 25 60 0" fill="none" stroke="#111" stroke-width="6"/>
+<rect x="0" y="0" width="300" height="400" fill="none" stroke="#111" stroke-width="6"/>
+<text x="150" y="385" text-anchor="middle" font-family="Courier New,monospace" font-size="14" font-weight="bold" fill="#111">tu foto aquí</text></svg>

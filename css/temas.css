@@ -1,0 +1,75 @@
+/* Temas de decoración. Cada personaje usa uno con  tema: "..."  en data/personajes.js
+   Para crear un tema nuevo: añade un bloque  body[data-tema="nombre"]  aquí y una entrada en js/temas.js */
+
+/* ---------- MAR ---------- */
+body[data-tema="mar"]{
+  --fondo:#e4f5ff;
+  --titulo:var(--s);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='26'%3E%3Cpath d='M0 13 Q16 1 32 13 T64 13' fill='none' stroke='%238fd3ff' stroke-width='2.5'/%3E%3C/svg%3E");
+  background-size:64px 26px;
+}
+body[data-tema="mar"] .win{box-shadow:6px 6px 0 var(--k)}
+body[data-tema="mar"] .win-t{background:repeating-linear-gradient(90deg,var(--s) 0 22px,#b7e4ff 22px 44px)}
+body[data-tema="mar"] .dash{background:var(--s-soft);border-style:dotted}
+
+/* ---------- APOCALIPSIS ---------- */
+body[data-tema="apocalipsis"]{
+  --fondo:#fff0a0;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Cpath d='M0 28 L28 0' stroke='%23111' stroke-opacity='.09' stroke-width='7'/%3E%3C/svg%3E");
+  background-size:28px 28px;
+}
+body[data-tema="apocalipsis"] .win-t{
+  background:repeating-linear-gradient(-45deg,var(--y) 0 14px,var(--k) 14px 28px);color:var(--k);
+}
+body[data-tema="apocalipsis"] .win-t span{background:var(--y);padding:0 8px;border:2px solid var(--k)}
+body[data-tema="apocalipsis"] .win{box-shadow:8px 8px 0 var(--k)}
+body[data-tema="apocalipsis"] .dash{border-style:solid;background:#fffbe0}
+body[data-tema="apocalipsis"] .cinta{background:var(--y)}
+
+/* ---------- BOSQUE ---------- */
+body[data-tema="bosque"]{
+  --fondo:#f4fbff;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 6 L33 30 H11Z M22 18 L36 40 H8Z' fill='none' stroke='%23111' stroke-opacity='.16' stroke-width='2'/%3E%3C/svg%3E");
+  background-size:44px 44px;
+}
+body[data-tema="bosque"] .win-t{background:var(--y)}
+body[data-tema="bosque"] .dash{border-style:dashed;background:#fffbe0}
+body[data-tema="bosque"] .win{border-radius:0 18px 0 18px;overflow:visible}
+body[data-tema="bosque"] .win-t{border-radius:0 15px 0 0}
+
+/* ---------- ESPACIO ---------- */
+body[data-tema="espacio"]{
+  --fondo:#111;
+  --titulo:var(--y);
+  color:var(--w);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Ccircle cx='10' cy='14' r='1.6' fill='%23fff'/%3E%3Ccircle cx='52' cy='40' r='1.1' fill='%23ffd60a'/%3E%3Ccircle cx='74' cy='74' r='1.6' fill='%238fd3ff'/%3E%3Ccircle cx='30' cy='66' r='1' fill='%23fff'/%3E%3C/svg%3E");
+  background-size:90px 90px;
+}
+body[data-tema="espacio"] .win{color:var(--k);border-color:var(--w);box-shadow:6px 6px 0 var(--s)}
+body[data-tema="espacio"] .win-t{border-bottom-color:var(--w);background:var(--y)}
+body[data-tema="espacio"] .chip,
+body[data-tema="espacio"] .btn3d{border-color:var(--k)}
+body[data-tema="espacio"] .urlbar,
+body[data-tema="espacio"] .cinta{border-color:var(--w);color:var(--k);box-shadow:4px 4px 0 var(--s)}
+body[data-tema="espacio"] .card{border-color:var(--w);box-shadow:5px 5px 0 var(--s)}
+body[data-tema="espacio"] .pie{color:var(--w)}
+body[data-tema="espacio"] .migas .btn3d{box-shadow:4px 4px 0 var(--s)}
+
+/* ---------- pegatinas en la esquina de las ventanas ---------- */
+.sticker{position:absolute;width:54px;height:54px;pointer-events:none;z-index:3}
+.sticker.tr{top:-46px;right:-6px;transform:rotate(12deg)}
+.sticker.bl{bottom:-24px;left:-18px;transform:rotate(-10deg)}
+.sticker svg{width:100%;height:100%;overflow:visible}
+
+/* sprites laterales (solo pantallas anchas) */
+.lateral{position:fixed;top:0;bottom:0;width:70px;pointer-events:none;z-index:0;display:none}
+.lateral.izq{left:calc(50% - 650px)}
+.lateral.der{right:calc(50% - 650px)}
+.lateral svg{position:absolute;width:48px;height:48px}
+@media (min-width:1360px){.lateral{display:block}}
+@media (prefers-reduced-motion:no-preference){
+  .lateral svg{animation:flota 6s ease-in-out infinite}
+  .lateral svg:nth-child(2n){animation-delay:-2s}
+  .lateral svg:nth-child(3n){animation-delay:-4s}
+}
+@keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}

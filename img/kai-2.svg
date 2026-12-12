@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+<rect width="300" height="400" fill="#fff"/><path d="M0 320 Q50 290 100 320 T200 320 T300 320 V400 H0Z" fill="#8fd3ff" stroke="#111" stroke-width="4"/><path d="M60 250 l40-30 40 30 -40 20z" fill="#ffd60a" stroke="#111" stroke-width="4"/><circle cx="220" cy="120" r="14" fill="#fff" stroke="#111" stroke-width="3"/>
+<rect x="0" y="0" width="300" height="400" fill="none" stroke="#111" stroke-width="6"/>
+<text x="150" y="385" text-anchor="middle" font-family="Courier New,monospace" font-size="14" font-weight="bold" fill="#111">imagen de ejemplo</text></svg>
