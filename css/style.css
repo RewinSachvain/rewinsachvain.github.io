@@ -96,7 +96,7 @@ img{max-width:100%;display:block}
 .win-b{padding:14px}
 .win-b>*+*{margin-top:12px}
 .win-b>p{margin-block:0}
-.win-b>p+p{margin-top:12px}
+.win-b>*+p{margin-top:12px}
 .dash{border:2px dashed var(--line);padding:12px;background:var(--surf2)}
 .dash p{margin:0}
 .dash p+p{margin-top:.8em}
@@ -105,8 +105,12 @@ img{max-width:100%;display:block}
 .filas li span:first-child{font-weight:700}
 .filas li span:last-child{text-align:right}
 .marco{border:2px solid var(--line);background:var(--surf2)}
-.marco img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.marco img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%}
 .suave{color:var(--ink-suave)}
+.epigrafe{margin:0;padding:14px 16px;background:var(--surf2);border:2px solid var(--line);border-left:8px solid var(--y)}
+.epigrafe p{margin:0}
+.epigrafe .frase{font-style:italic;font-weight:700;font-size:16px;line-height:1.5}
+.epigrafe .frase+p{margin-top:12px;color:var(--ink-suave)}
 
 /* layouts */
 .cols{display:grid;grid-template-columns:300px minmax(0,1fr);gap:24px;align-items:start}
@@ -138,7 +142,7 @@ span.tag{cursor:default;background:var(--s);color:var(--on-acento)}
 }
 .card:hover,.card:focus-visible{transform:translate(-3px,-3px);box-shadow:8px 8px 0 var(--sombra)}
 .card .pic{aspect-ratio:3/4;border-bottom:2px solid var(--line);background:var(--surf2)}
-.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
 .card .info{padding:10px 12px 12px;display:flex;flex-direction:column;gap:6px;flex:1}
 .card h3{margin:0;font-size:16px}
 .card p{margin:0;font-size:13px;line-height:1.4;color:var(--ink-suave)}
@@ -160,7 +164,7 @@ span.tag{cursor:default;background:var(--s);color:var(--on-acento)}
 .migas{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
 .galeria{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
 .galeria button{padding:0;border:2px solid var(--line);background:var(--surf2);cursor:zoom-in;box-shadow:3px 3px 0 var(--sombra)}
-.galeria img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.galeria img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%}
 .links{display:flex;gap:14px;flex-wrap:wrap}
 .nombre-grande{margin:0 0 4px;font-size:28px;line-height:1.15}
 .sub{margin:0}

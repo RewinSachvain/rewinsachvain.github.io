@@ -81,6 +81,9 @@
     el('div', { class: 'tags' }, ...p.tags.map((t) => el('span', { class: 'tag', text: t }))));
 
   const desc = ventana('DESCRIPCIÓN',
+    p.epigrafe ? el('blockquote', { class: 'epigrafe' },
+      el('p', { class: 'frase', text: p.epigrafe.frase }),
+      p.epigrafe.texto ? el('p', { text: p.epigrafe.texto }) : null) : null,
     ...(p.descripcion || []).map((t) => el('p', { text: t })),
     p.aviso ? el('div', { class: 'dash' }, el('p', { text: p.aviso })) : null);
   desc.append(Comun.pegatina(sprites[2 % sprites.length], 'tr'));

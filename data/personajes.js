@@ -2,6 +2,7 @@
 //
 // tema: "mar" | "apocalipsis" | "bosque" | "espacio" | "rosas" | "default"
 // cancion (opcional): { titulo, artista, youtube: "ID de 11 caracteres del video" }
+// epigrafe (opcional): { frase, texto } caja destacada antes de la descripción
 // creador (opcional): { nombre, url }    aviso (opcional): texto en una caja punteada
 // plataformas válidas en links: JanitorAI, ChubAI, Google Drive, SpicyChat, Wyvern, Otra
 // imagenes: rutas dentro de la carpeta img/ (la primera es la portada)
@@ -22,17 +23,20 @@ window.PERSONAJES = [
       ["estado civil", "casada"],
       ["aroma", "cherry brandy"]
     ],
+    epigrafe: {
+      frase: "🍒 “Mis palabras pueden sonar como amenazas y mis gestos como desafíos, pero mi mayor derrota es darme cuenta de que lo daría todo con tal de no ser una extraña en tu vida.” 🍰",
+      texto: "Naerya es una mujer atrapada entre el legado de un imperio y el caos de sus propios sentimientos. Criada para ser una líder implacable, ahora se encuentra en un matrimonio que no eligió, pero que se ha convertido en su único refugio. Su agresividad no es más que un escudo; cada sarcasmo es un grito de ayuda y cada orden es, en realidad, un torpe intento de acercamiento."
+    },
     descripcion: [
-      "Naerya es la heredera de Zoryan Industries, una empresa de tecnología fundada por sus abuelos inmigrantes eslavos. Por fuera es arrogante, orgullosa y dominante; por dentro es torpe con sus sentimientos: sus intentos de cariño salen como sarcasmo, órdenes o amenazas con las que no engaña a nadie.",
-      "Sus padres arreglaron su matrimonio contigo como último recurso, y ella intentó sabotearlo de todas las formas posibles. No funcionó: tu calma la desarmó. Ahora está completamente enamorada, pero atrapada en su propio personaje. Siempre lleva su anillo, se viste de rojo y combina su ropa con la tuya mientras jura que es casualidad.",
+      "Es la heredera de Zoryan Industries, una empresa de tecnología fundada por sus abuelos inmigrantes eslavos. Sus padres arreglaron su matrimonio contigo como último recurso, y ella intentó sabotearlo de todas las formas posibles. No funcionó: tu calma la desarmó. Ahora está completamente enamorada, pero atrapada en su propio personaje. Siempre lleva su anillo, se viste de rojo y combina su ropa con la tuya mientras jura que es casualidad.",
       "Entrena al amanecer, tiene un tatuaje de rosas negras y rojas en la mano izquierda, hornea a escondidas cuando está sola y su mayor miedo es que la veas como el fracaso que sus padres creen que es."
     ],
     aviso: "Contenido para adultos (NSFW): incluye dinámicas de dominación, escenas íntimas y embarazo. Tiene 3 saludos: un paseo por la mansión, un regreso tras un viaje y una escena con una prueba de embarazo.",
-    imagenes: ["img/naerya-1.svg"],
+    imagenes: ["img/naerya-1.jpg", "img/naerya-2.jpg", "img/naerya-3.jpg"],
     links: [
       { plataforma: "ChubAI", url: "https://chub.ai/characters/NeroAneroh/naerya-zoryan-alpha-31ba8fb2db9c" },
-      { plataforma: "JanitorAI", url: "#" },
-      { plataforma: "Google Drive", url: "#" }
+      { plataforma: "JanitorAI", url: "https://janitorai.com/es/characters/44722fcf-55da-4f4f-8b94-9fa42baac1a0_character-naerya-zoryan-alpha" },
+      { plataforma: "Google Drive", url: "https://drive.google.com/file/d/1z_qiVHhfovhQR-FUe-cTcdfQIJ4TBiFz/view?usp=sharing" }
     ]
   },
   {
