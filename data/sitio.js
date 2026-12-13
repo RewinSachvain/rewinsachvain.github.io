@@ -1,7 +1,7 @@
 // Datos generales del sitio. Edita aquí tu nombre, bio, novedades, etc.
 window.SITIO = {
   nombre: "MI RINCÓN DE BOTS",
-  url: "https://rewinsachvain.github.io/Rewin/",
+  url: "https://rewinsachvain.github.io/",
   nav: [
     { texto: "inicio", href: "index.html" },
     { texto: "personajes", href: "index.html#personajes" },
