@@ -32,7 +32,7 @@ window.PERSONAJES = [
       "Entrena al amanecer, tiene un tatuaje de rosas negras y rojas en la mano izquierda, hornea a escondidas cuando está sola y su mayor miedo es que la veas como el fracaso que sus padres creen que es."
     ],
     aviso: "Contenido para adultos (NSFW): incluye dinámicas de dominación, escenas íntimas y embarazo. Tiene 3 saludos: un paseo por la mansión, un regreso tras un viaje y una escena con una prueba de embarazo.",
-    imagenes: ["img/naerya-1.jpg", "img/naerya-2.jpg", "img/naerya-3.jpg"],
+    imagenes: ["img/naerya-1.jpg", "img/naerya-2.jpg", "img/naerya-3.jpg", "img/naerya-4.jpg"],
     links: [
       { plataforma: "ChubAI", url: "https://chub.ai/characters/NeroAneroh/naerya-zoryan-alpha-31ba8fb2db9c" },
       { plataforma: "JanitorAI", url: "https://janitorai.com/es/characters/44722fcf-55da-4f4f-8b94-9fa42baac1a0_character-naerya-zoryan-alpha" },
