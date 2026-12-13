@@ -42,7 +42,9 @@
       el('div', { class: 'info' },
         el('h3', { text: p.nombre }),
         el('p', { text: p.resumen }),
-        el('span', { class: 'tema', text: (window.TEMAS[p.tema] || window.TEMAS.default).nombre })));
+        el('div', { class: 'marcas' },
+          el('span', { class: 'tema', text: (window.TEMAS[p.tema] || window.TEMAS.default).nombre }),
+          p.tags.some((t) => norm(t) === 'nsfw') ? el('span', { class: 'badge18', text: '+18' }) : null)));
   }
 
   function pintar() {

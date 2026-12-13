@@ -1,9 +1,40 @@
 // Lista de personajes. Para añadir uno, copia un bloque y cambia los datos.
 //
-// tema: "mar" | "apocalipsis" | "bosque" | "espacio" | "default"
+// tema: "mar" | "apocalipsis" | "bosque" | "espacio" | "rosas" | "default"
+// cancion (opcional): { titulo, artista, youtube: "ID de 11 caracteres del video" }
+// creador (opcional): { nombre, url }    aviso (opcional): texto en una caja punteada
 // plataformas válidas en links: JanitorAI, ChubAI, Google Drive, SpicyChat, Wyvern, Otra
 // imagenes: rutas dentro de la carpeta img/ (la primera es la portada)
 window.PERSONAJES = [
+  {
+    id: "naerya-zoryan",
+    nombre: "Naerya Zoryan - Alpha",
+    resumen: "Heredera arrogante de un imperio tecnológico, casada por arreglo y perdidamente enamorada sin saber decirlo.",
+    tema: "rosas",
+    tags: ["NSFW", "Femenino", "Enemies to Lovers", "Angst", "Dominante", "Embarazo"],
+    creador: { nombre: "NeroAneroh", url: "https://chub.ai/characters/NeroAneroh/naerya-zoryan-alpha-31ba8fb2db9c" },
+    cancion: { titulo: "Celos", artista: "Fanny Lu", youtube: "jGTcXOWplL8" },
+    datos: [
+      ["edad", "26"],
+      ["subgénero", "Alpha"],
+      ["altura", "1.72 m"],
+      ["cumpleaños", "13 de diciembre"],
+      ["estado civil", "casada"],
+      ["aroma", "cherry brandy"]
+    ],
+    descripcion: [
+      "Naerya es la heredera de Zoryan Industries, una empresa de tecnología fundada por sus abuelos inmigrantes eslavos. Por fuera es arrogante, orgullosa y dominante; por dentro es torpe con sus sentimientos: sus intentos de cariño salen como sarcasmo, órdenes o amenazas con las que no engaña a nadie.",
+      "Sus padres arreglaron su matrimonio contigo como último recurso, y ella intentó sabotearlo de todas las formas posibles. No funcionó: tu calma la desarmó. Ahora está completamente enamorada, pero atrapada en su propio personaje. Siempre lleva su anillo, se viste de rojo y combina su ropa con la tuya mientras jura que es casualidad.",
+      "Entrena al amanecer, tiene un tatuaje de rosas negras y rojas en la mano izquierda, hornea a escondidas cuando está sola y su mayor miedo es que la veas como el fracaso que sus padres creen que es."
+    ],
+    aviso: "Contenido para adultos (NSFW): incluye dinámicas de dominación, escenas íntimas y embarazo. Tiene 3 saludos: un paseo por la mansión, un regreso tras un viaje y una escena con una prueba de embarazo.",
+    imagenes: ["img/naerya-1.svg"],
+    links: [
+      { plataforma: "ChubAI", url: "https://chub.ai/characters/NeroAneroh/naerya-zoryan-alpha-31ba8fb2db9c" },
+      { plataforma: "JanitorAI", url: "#" },
+      { plataforma: "Google Drive", url: "#" }
+    ]
+  },
   {
     id: "kai",
     nombre: "Kai (ejemplo)",

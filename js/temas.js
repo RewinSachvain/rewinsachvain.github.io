@@ -17,6 +17,9 @@
     pine: wrap(`<path d="M24 4 L36 22 H29 L40 36 H8 L19 22 H12Z" fill="${S}" ${st}/><rect x="21" y="36" width="6" height="9" fill="${Y}" ${st}/>`),
     leaf: wrap(`<path d="M8 40 Q6 12 38 8 Q42 38 8 40Z" fill="${Y}" ${st}/><path d="M8 40 L30 18" fill="none" ${st}/>`),
     mushroom: wrap(`<path d="M6 26 Q6 6 24 6 Q42 6 42 26Z" fill="${W}" ${st}/><rect x="17" y="26" width="14" height="16" fill="${Y}" ${st}/><circle cx="16" cy="17" r="3" fill="${S}" stroke="${K}" stroke-width="2"/><circle cx="30" cy="14" r="3" fill="${S}" stroke="${K}" stroke-width="2"/>`),
+    rose: wrap(`<path d="M24 32 V46" fill="none" ${st}/><path d="M24 40 Q33 35 36 42 Q29 46 24 40Z" fill="${S}" ${st}/><circle cx="24" cy="19" r="15" fill="#e63946" ${st}/><path d="M14 19 Q24 7 34 19 Q24 29 14 19Z M19 19 Q24 13 29 19" fill="none" ${st}/>`),
+    cherry: wrap(`<path d="M14 32 Q18 12 31 6 M33 34 Q33 16 31 6" fill="none" ${st}/><circle cx="14" cy="35" r="9" fill="#e63946" ${st}/><circle cx="33" cy="37" r="9" fill="#e63946" ${st}/><path d="M31 6 Q40 3 44 10 Q35 13 31 6Z" fill="${Y}" ${st}/>`),
+    ring: wrap(`<circle cx="24" cy="29" r="12" fill="none" stroke="${K}" stroke-width="9"/><circle cx="24" cy="29" r="12" fill="none" stroke="${Y}" stroke-width="4.5"/><path d="M24 4 L31 12 L24 19 L17 12Z" fill="${S}" ${st}/>`),
     planet: wrap(`<circle cx="24" cy="24" r="12" fill="${S}" ${st}/><ellipse cx="24" cy="24" rx="21" ry="6" fill="none" ${st} transform="rotate(-20 24 24)"/>`)
   };
 
@@ -25,7 +28,8 @@
     mar:         { nombre: 'mar',         glifos: '~ ≈ ~ ≈ ○ ◦ ≈ ~', sprites: ['fish', 'shell', 'bubble'] },
     apocalipsis: { nombre: 'apocalipsis', glifos: '⚠ ✕ ⚠ ✕ ▲ ✕', sprites: ['warn', 'crack', 'cloud'] },
     bosque:      { nombre: 'bosque',      glifos: '▲ ♣ ▲ ♣ ❀ ▲', sprites: ['pine', 'leaf', 'mushroom'] },
-    espacio:     { nombre: 'espacio',     glifos: '✦ · ✧ · ✦ · ✧', sprites: ['star', 'planet', 'star'] }
+    espacio:     { nombre: 'espacio',     glifos: '✦ · ✧ · ✦ · ✧', sprites: ['star', 'planet', 'star'] },
+    rosas:       { nombre: 'rosas',       glifos: '❀ ♥ ❀ ♥ ❀ ♥', sprites: ['rose', 'cherry', 'ring'] }
   };
 
   window.TEMAS = TEMAS;

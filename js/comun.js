@@ -34,6 +34,25 @@
     return el('div', { class: 'sticker ' + pos, html: window.SPRITES[nombre] || '' });
   }
 
+  // modo oscuro (por defecto) / claro, recordado en este navegador
+  function botonModo() {
+    const root = document.documentElement;
+    const b = el('button', { class: 'btn3d btn-modo', type: 'button' });
+    const pintar = () => {
+      const claro = root.dataset.modo === 'claro';
+      b.textContent = claro ? '☾ oscuro' : '☀ claro';
+      b.setAttribute('aria-label', claro ? 'Cambiar a modo oscuro' : 'Cambiar a modo claro');
+    };
+    b.addEventListener('click', () => {
+      const claro = root.dataset.modo !== 'claro';
+      if (claro) root.dataset.modo = 'claro'; else delete root.dataset.modo;
+      try { localStorage.setItem('modo', claro ? 'claro' : 'oscuro'); } catch (e) {}
+      pintar();
+    });
+    pintar();
+    return b;
+  }
+
   function iniciar(temaId) {
     const tema = window.TEMAS[temaId] ? temaId : 'default';
     const def = window.TEMAS[tema];
@@ -60,7 +79,8 @@
       el('div', { class: 'bar' },
         el('div', { class: 'urlbar' }, el('span', { text: '⌂ ' + S.url }), el('span', { text: '★', 'aria-hidden': 'true' })),
         el('nav', { class: 'nav', 'aria-label': 'principal' },
-          ...S.nav.map((n, i) => el('a', { class: 'btn3d' + (i % 2 ? ' sky' : ''), href: n.href, text: n.texto })))),
+          ...S.nav.map((n, i) => el('a', { class: 'btn3d' + (i % 2 ? ' sky' : ''), href: n.href, text: n.texto })),
+          botonModo())),
       cinta
     ];
     page.prepend(...cabecera);
